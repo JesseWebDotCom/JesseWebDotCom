@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-11-27  commit  home  Pin Stack 1418672
-2026-11-27  commit  home  Pin Stack f9f88c1
-2026-11-27  commit  home  Pin Stack 68d6366
-2026-11-27  commit  home  Catalogs: Stack usage strings (English and Spanish)
-2026-11-27  commit  home  Stack General: live use of the Stack's computer (memory share, what is loaded, job
+2026-11-28  commit  home  Design record: integrations directory and the open publishing question
+2026-11-28  commit  home  Episode page: nothing about ad skipping unless there are detected breaks to show
+2026-11-28  commit  home  Review report: plain hyphens
+2026-11-28  commit  home  Bench: the dry run of scripts/browser-bench.ts reads a not-found expectation
+2026-11-28  commit  home  Bench: not-found scorer typechecks in the scripts project
 ```
 <!--ACTIVITY:END-->
 
