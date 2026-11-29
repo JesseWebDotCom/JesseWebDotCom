@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-11-28  commit  home  Design record: integrations directory and the open publishing question
-2026-11-28  commit  home  Episode page: nothing about ad skipping unless there are detected breaks to show
-2026-11-28  commit  home  Review report: plain hyphens
-2026-11-28  commit  home  Bench: the dry run of scripts/browser-bench.ts reads a not-found expectation
-2026-11-28  commit  home  Bench: not-found scorer typechecks in the scripts project
+2026-11-29  commit  home     Pin Stack 446af4d
+2026-11-29  commit  home     Pin ui-v0.5.798
+2026-11-29  commit  commons  ui 0.5.798: a session the hosted browser page starts with a start address is ha
+2026-11-29  commit  home     Pin ui-v0.5.797
+2026-11-29  commit  home     Browser app: catalog test lists and translation catalogs
 ```
 <!--ACTIVITY:END-->
 
