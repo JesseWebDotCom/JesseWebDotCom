@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-11-29  commit  home     Pin Stack 446af4d
-2026-11-29  commit  home     Pin ui-v0.5.798
-2026-11-29  commit  commons  ui 0.5.798: a session the hosted browser page starts with a start address is ha
-2026-11-29  commit  home     Pin ui-v0.5.797
-2026-11-29  commit  home     Browser app: catalog test lists and translation catalogs
+2026-11-30  commit  home     Pin ui-v0.5.853
+2026-11-30  commit  home     Pin Stack 61d36bc
+2026-11-30  commit  commons  ui 0.5.853: hosted browser page recovers after a stopped picture; a person's bl
+2026-11-30  commit  home     Pin Stack 43c3578
+2026-11-30  commit  home     Pin Stack 51846ea
 ```
 <!--ACTIVITY:END-->
 
