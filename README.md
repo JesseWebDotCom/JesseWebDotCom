@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-11-30  commit  home     Pin ui-v0.5.853
-2026-11-30  commit  home     Pin Stack 61d36bc
-2026-11-30  commit  commons  ui 0.5.853: hosted browser page recovers after a stopped picture; a person's bl
-2026-11-30  commit  home     Pin Stack 43c3578
-2026-11-30  commit  home     Pin Stack 51846ea
+2026-12-01  commit  home  Image pages list only the person's own pictures, so every tile opens in the Studio
+2026-12-01  commit  home  Test: a fetched picture in Trash is not listed and the Studio refuses it (written 
+2026-12-01  commit  home  Test: every image the Library lists for its owner must open in the Studio (guards 
+2026-12-01  commit  home  Studio: a fetched picture the person owns (podcast art) opens and edits like any L
+2026-12-01  commit  home  Settings, Stack: Home draws kit screens over one generic relay (/api/stack/relay),
 ```
 <!--ACTIVITY:END-->
 
