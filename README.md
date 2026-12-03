@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-01  commit  home  Image pages list only the person's own pictures, so every tile opens in the Studio
-2026-12-01  commit  home  Test: a fetched picture in Trash is not listed and the Studio refuses it (written 
-2026-12-01  commit  home  Test: every image the Library lists for its owner must open in the Studio (guards 
-2026-12-01  commit  home  Studio: a fetched picture the person owns (podcast art) opens and edits like any L
-2026-12-01  commit  home  Settings, Stack: Home draws kit screens over one generic relay (/api/stack/relay),
+2026-12-03  commit  home  Audio navigation (U1): phone and tablet chips follow the Browse or Create mode, on
+2026-12-03  commit  home  ffmpeg (13a): one runner with a kill timeout scaled to song length and at most 2 a
+2026-12-03  commit  home  Speech page (U7): searchable voice list with a play icon per row, kit Player for s
+2026-12-03  commit  home  Music player bar (04): sit above the phone nav with --phone-nav-offset, minimal ph
+2026-12-03  commit  home  Test: the clip details say Landscape (the card copy changed in 421f1d12e), so main
 ```
 <!--ACTIVITY:END-->
 
