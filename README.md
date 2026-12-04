@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-03  commit  home  Audio navigation (U1): phone and tablet chips follow the Browse or Create mode, on
-2026-12-03  commit  home  ffmpeg (13a): one runner with a kill timeout scaled to song length and at most 2 a
-2026-12-03  commit  home  Speech page (U7): searchable voice list with a play icon per row, kit Player for s
-2026-12-03  commit  home  Music player bar (04): sit above the phone nav with --phone-nav-offset, minimal ph
-2026-12-03  commit  home  Test: the clip details say Landscape (the card copy changed in 421f1d12e), so main
+2026-12-04  commit  home  Design record: new songs switch to YuE2 after a 9 of 9 blind test
+2026-12-04  commit  home  Docs: register entry 42, Max 429 after a sweep, stale lease unproven
+2026-12-04  commit  home  Pin Stack 6ade903
+2026-12-04  commit  home  Docs: final report, window tests, 27B and Max tuning sweeps, Open list
+2026-12-04  commit  home  Remix and edit: restyle accepts a strength (0.3 to 1), default stays 0.6
 ```
 <!--ACTIVITY:END-->
 
