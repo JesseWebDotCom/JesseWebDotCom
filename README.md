@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-04  commit  home  Design record: new songs switch to YuE2 after a 9 of 9 blind test
-2026-12-04  commit  home  Docs: register entry 42, Max 429 after a sweep, stale lease unproven
-2026-12-04  commit  home  Pin Stack 6ade903
-2026-12-04  commit  home  Docs: final report, window tests, 27B and Max tuning sweeps, Open list
-2026-12-04  commit  home  Remix and edit: restyle accepts a strength (0.3 to 1), default stays 0.6
+2026-12-05  commit  home     Docs: Qwen4 Atomic and Synchopate non-speed rows, empty replies the remaining g
+2026-12-05  commit  home     Test: composer modes expect the Frame chip group and the Style looks Create ser
+2026-12-05  commit  commons  Track Studio JKL transport seeks ten seconds
+2026-12-05  commit  home     Docs: pictures studio explains edit previews
+2026-12-05  commit  home     Song details: a version's Download link uses the same icon size as its Play but
 ```
 <!--ACTIVITY:END-->
 
