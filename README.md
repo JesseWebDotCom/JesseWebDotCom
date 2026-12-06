@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-05  commit  home     Docs: Qwen4 Atomic and Synchopate non-speed rows, empty replies the remaining g
-2026-12-05  commit  home     Test: composer modes expect the Frame chip group and the Style looks Create ser
-2026-12-05  commit  commons  Track Studio JKL transport seeks ten seconds
-2026-12-05  commit  home     Docs: pictures studio explains edit previews
-2026-12-05  commit  home     Song details: a version's Download link uses the same icon size as its Play but
+2026-12-06  commit  home  Test: conversationBench follows two behavior changes: a promise-only lookup reply 
+2026-12-06  commit  home  Pin Stack 8070a43
+2026-12-06  commit  home  Chat gap: final search-assist result (blocking rescue +3.2 s first text, non-block
+2026-12-06  commit  home  RESCUE-NONBLOCK-01: the rescue lookup-claim hold applies only to turns the learned
+2026-12-06  commit  home  Tests: resetDb pins chat.search_assist off so turn tests measure the plain reply p
 ```
 <!--ACTIVITY:END-->
 
