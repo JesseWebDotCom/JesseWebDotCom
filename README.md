@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-06  commit  home  Test: conversationBench follows two behavior changes: a promise-only lookup reply 
-2026-12-06  commit  home  Pin Stack 8070a43
-2026-12-06  commit  home  Chat gap: final search-assist result (blocking rescue +3.2 s first text, non-block
-2026-12-06  commit  home  RESCUE-NONBLOCK-01: the rescue lookup-claim hold applies only to turns the learned
-2026-12-06  commit  home  Tests: resetDb pins chat.search_assist off so turn tests measure the plain reply p
+2026-12-07  commit  home  Contacts and Google-group undo runners wired into journalRunners; contacts_write v
+2026-12-07  commit  home  tools-recall-01: a strict arm that adds strict true to every tool on the wire (STR
+2026-12-07  commit  home  Strict tool arguments: send strict true on tool definitions for models whose recor
+2026-12-07  commit  home  Chat reply: checkEffects compares claimed effects (sent, moved, deleted, scheduled
+2026-12-07  commit  home  Contacts: cleanup bench on fake CardDAV data proving snapshot, plan approval, inje
 ```
 <!--ACTIVITY:END-->
 
