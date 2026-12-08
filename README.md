@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-07  commit  home  Contacts and Google-group undo runners wired into journalRunners; contacts_write v
-2026-12-07  commit  home  tools-recall-01: a strict arm that adds strict true to every tool on the wire (STR
-2026-12-07  commit  home  Strict tool arguments: send strict true on tool definitions for models whose recor
-2026-12-07  commit  home  Chat reply: checkEffects compares claimed effects (sent, moved, deleted, scheduled
-2026-12-07  commit  home  Contacts: cleanup bench on fake CardDAV data proving snapshot, plan approval, inje
+2026-12-08  commit  commons  bot-host: ruff format
+2026-12-08  commit  commons  bot-host: wrap long test line
+2026-12-08  commit  commons  bot-host: BotIdentity gains product_name and persona_text (slice 4 step 1, addi
+2026-12-08  commit  home     Fix red: mediaDetailPages resets the database before each test so an earlier fi
+2026-12-08  commit  home     Fix red: the carry-offer fixture keeps a 400-token margin, the real core grew p
 ```
 <!--ACTIVITY:END-->
 

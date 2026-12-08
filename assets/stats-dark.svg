@@ -8,10 +8,10 @@
     <text x="248" y="72"><tspan fill="#7ee787" font-weight="600">jesse</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#79c0ff" font-weight="600">github</tspan><tspan fill="#8b949e">  ────────────────────────</tspan></text>
     <text x="248" y="96"><tspan fill="#7ee787">host         </tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">github.com/JesseWebDotCom</tspan></text>
     <text x="248" y="120"><tspan fill="#7ee787">repos        </tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">25 public (originals, no forks)</tspan></text>
-    <text x="248" y="144"><tspan fill="#7ee787">stars earned </tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">161</tspan></text>
+    <text x="248" y="144"><tspan fill="#7ee787">stars earned </tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">162</tspan></text>
     <text x="248" y="168"><tspan fill="#7ee787">books shipped</tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">5 (Windows Admin Scripting series + C# 2005)</tspan></text>
     <text x="248" y="192"><tspan fill="#7ee787">uptime       </tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#e6edf3">30+ years in enterprise tech</tspan></text>
-    <rect x="248.0" y="218" width="460.5" height="10" fill="#3178c6"/><rect x="708.5" y="218" width="59.7" height="10" fill="#555555"/><rect x="768.2" y="218" width="24.0" height="10" fill="#00ADD8"/><rect x="792.2" y="218" width="12.2" height="10" fill="#e34c26"/><rect x="804.4" y="218" width="11.9" height="10" fill="#3572A5"/><rect x="816.3" y="218" width="10.3" height="10" fill="#f1e05a"/>
+    <rect x="248.0" y="218" width="460.4" height="10" fill="#3178c6"/><rect x="708.4" y="218" width="59.7" height="10" fill="#555555"/><rect x="768.1" y="218" width="24.0" height="10" fill="#00ADD8"/><rect x="792.2" y="218" width="12.2" height="10" fill="#e34c26"/><rect x="804.4" y="218" width="11.9" height="10" fill="#3572A5"/><rect x="816.3" y="218" width="10.4" height="10" fill="#f1e05a"/>
     <circle cx="253" cy="244" r="5" fill="#3178c6"/><text x="266" y="248"><tspan fill="#e6edf3">TypeScript</tspan><tspan fill="#8b949e"> 76.2%</tspan></text>
     <circle cx="463" cy="244" r="5" fill="#555555"/><text x="476" y="248"><tspan fill="#e6edf3">C</tspan><tspan fill="#8b949e"> 9.9%</tspan></text>
     <circle cx="673" cy="244" r="5" fill="#00ADD8"/><text x="686" y="248"><tspan fill="#e6edf3">Go</tspan><tspan fill="#8b949e"> 4.0%</tspan></text>
