@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-08  commit  commons  bot-host: ruff format
-2026-12-08  commit  commons  bot-host: wrap long test line
-2026-12-08  commit  commons  bot-host: BotIdentity gains product_name and persona_text (slice 4 step 1, addi
-2026-12-08  commit  home     Fix red: mediaDetailPages resets the database before each test so an earlier fi
-2026-12-08  commit  home     Fix red: the carry-offer fixture keeps a 400-token margin, the real core grew p
+2026-12-09  commit  commons  bot-host 0.10.0: dashboard shell and style move here, brand and footer come fro
+2026-12-09  commit  home     Quote-backed support verdict for every searched answer: one schema call replace
+2026-12-08  commit  commons  bot-host: lock file for 0.9.1
+2026-12-08  commit  commons  bot-host 0.9.1: seams module (light), one shared TurnEvent
+2026-12-08  commit  commons  bot-host 0.9.0: the speech package moves into the shared host
 ```
 <!--ACTIVITY:END-->
 
