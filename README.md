@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-09  commit  commons  bot-host 0.10.0: dashboard shell and style move here, brand and footer come fro
-2026-12-09  commit  home     Quote-backed support verdict for every searched answer: one schema call replace
-2026-12-08  commit  commons  bot-host: lock file for 0.9.1
-2026-12-08  commit  commons  bot-host 0.9.1: seams module (light), one shared TurnEvent
-2026-12-08  commit  commons  bot-host 0.9.0: the speech package moves into the shared host
+2026-12-10  commit  commons  bot-host 0.24.0: expression engine hooks, yunet, selftest and dashboard seams
+2026-12-10  commit  commons  bot-host 0.23.0: SettingsBackendBase, the routes both bots serve, with a route 
+2026-12-10  commit  commons  bot-host 0.22.3: TIER_ITEMS is a plain dict again and tier_item honors module-l
+2026-12-10  commit  commons  bot-host 0.22.2: TIER_ITEMS accepts assignment again (monkeypatch.setitem) and 
+2026-12-10  commit  commons  bot-host 0.22.1: TIER_ITEMS is a full read-only mapping (get, items, values, le
 ```
 <!--ACTIVITY:END-->
 
