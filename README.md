@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-10  commit  commons  bot-host 0.24.0: expression engine hooks, yunet, selftest and dashboard seams
-2026-12-10  commit  commons  bot-host 0.23.0: SettingsBackendBase, the routes both bots serve, with a route 
-2026-12-10  commit  commons  bot-host 0.22.3: TIER_ITEMS is a plain dict again and tier_item honors module-l
-2026-12-10  commit  commons  bot-host 0.22.2: TIER_ITEMS accepts assignment again (monkeypatch.setitem) and 
-2026-12-10  commit  commons  bot-host 0.22.1: TIER_ITEMS is a full read-only mapping (get, items, values, le
+2026-12-11  commit  catalog              CI: pin the org standards to std-v0.4.3 like scripts/check.sh
+2026-12-11  commit  home                 Pin docs-kit to docs-kit-v0.2.6 (personal sponsor link) (verify mod
+2026-12-11  commit  commons              docs-kit 0.2.6: sponsor links use the personal Sponsors page until 
+2026-12-11  commit  getmaipai.github.io  Front door: sponsor links point to github.com/sponsors/JesseWebDotC
+2026-12-11  commit  catalog              Docs: sponsor links point to github.com/sponsors/JesseWebDotCom unt
 ```
 <!--ACTIVITY:END-->
 
