@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-11  commit  catalog              CI: pin the org standards to std-v0.4.3 like scripts/check.sh
-2026-12-11  commit  home                 Pin docs-kit to docs-kit-v0.2.6 (personal sponsor link) (verify mod
-2026-12-11  commit  commons              docs-kit 0.2.6: sponsor links use the personal Sponsors page until 
-2026-12-11  commit  getmaipai.github.io  Front door: sponsor links point to github.com/sponsors/JesseWebDotC
-2026-12-11  commit  catalog              Docs: sponsor links point to github.com/sponsors/JesseWebDotCom unt
+2026-12-12  commit  home  Pin Stack 1a51990c: coding memory tiers and the engine-swap drain fix
+2026-12-12  commit  home  boot-check: cleanup waits for the server and never fails a booted commit
+2026-12-12  commit  home  Pin Stack 62148aff: Splash 1.8.0 and the coding-max memory lease
+2026-12-11  commit  home  People gate v0: the blocking turn route drops the same turns as the stream (review
+2026-12-11  commit  home  Extract the catalogs for the people gate setting copy
 ```
 <!--ACTIVITY:END-->
 
