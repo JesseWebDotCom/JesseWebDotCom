@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-12  commit  home  Pin Stack 1a51990c: coding memory tiers and the engine-swap drain fix
-2026-12-12  commit  home  boot-check: cleanup waits for the server and never fails a booted commit
-2026-12-12  commit  home  Pin Stack 62148aff: Splash 1.8.0 and the coding-max memory lease
-2026-12-11  commit  home  People gate v0: the blocking turn route drops the same turns as the stream (review
-2026-12-11  commit  home  Extract the catalogs for the people gate setting copy
+2026-12-13  commit  home  chore(stack): carry the Stack commit that never freezes the picture reader
+2026-12-13  commit  home  docs(backlog): fixed speakers and smart displays are remembered sources
+2026-12-13  commit  home  docs(backlog): never remember where a mobile device was
+2026-12-13  commit  home  docs(backlog): remember audio sources by how often they move
+2026-12-13  commit  home  fix(robots): use the fast look when a detailed one is not available
 ```
 <!--ACTIVITY:END-->
 
