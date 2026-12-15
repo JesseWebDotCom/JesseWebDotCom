@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-13  commit  home  chore(stack): carry the Stack commit that never freezes the picture reader
-2026-12-13  commit  home  docs(backlog): fixed speakers and smart displays are remembered sources
-2026-12-13  commit  home  docs(backlog): never remember where a mobile device was
-2026-12-13  commit  home  docs(backlog): remember audio sources by how often they move
-2026-12-13  commit  home  fix(robots): use the fast look when a detailed one is not available
+2026-12-14  commit  home  docs(dev): regenerate the code map for the addressed gate files
+2026-12-14  commit  home  feat(robot): answer only when spoken to, behind a per-robot switch that is off
+2026-12-14  commit  home  fix(robot): a person elsewhere in view no longer switches the TV check off
+2026-12-14  commit  home  feat(robot): keep an hour of what a robot saw, in memory only
+2026-12-14  commit  home  fix(robot): ask for the picture when the question ends, and answer only from it
 ```
 <!--ACTIVITY:END-->
 
