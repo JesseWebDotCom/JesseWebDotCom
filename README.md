@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-15  commit  home     docs(rules): Place memory rules P1 to P7 (PLACE-00)
-2026-12-15  commit  commons  spec 0.1.556: PlaceView and PlaceLandmark, the records behind place memory (PLA
-2026-12-15  commit  home     docs(design): place memory, how the robot knows where it is and what is around 
-2026-12-15  commit  commons  bot-host 0.32.3: the AI page honors a bot's BRAIN_NOW (what it really runs)
-2026-12-15  commit  home     docs(design): attend-and-scan owner decisions, draft rule A5, inline architect 
+2026-12-16  commit  home     feat(place): a face in a picture or on a screen is never matched as present (PL
+2026-12-16  commit  commons  fix(ui): trigger popover heading only while open
+2026-12-16  commit  home     feat(place): the survey tells screens, framed pictures, mirrors and windows apa
+2026-12-16  commit  commons  feat(ui): mention list icon, heading and fill width
+2026-12-16  commit  home     docs(plans): scorecard Seen for the compact question, pinned find and the Code 
 ```
 <!--ACTIVITY:END-->
 
