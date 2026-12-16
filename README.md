@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-14  commit  home  docs(dev): regenerate the code map for the addressed gate files
-2026-12-14  commit  home  feat(robot): answer only when spoken to, behind a per-robot switch that is off
-2026-12-14  commit  home  fix(robot): a person elsewhere in view no longer switches the TV check off
-2026-12-14  commit  home  feat(robot): keep an hour of what a robot saw, in memory only
-2026-12-14  commit  home  fix(robot): ask for the picture when the question ends, and answer only from it
+2026-12-15  commit  home     docs(rules): Place memory rules P1 to P7 (PLACE-00)
+2026-12-15  commit  commons  spec 0.1.556: PlaceView and PlaceLandmark, the records behind place memory (PLA
+2026-12-15  commit  home     docs(design): place memory, how the robot knows where it is and what is around 
+2026-12-15  commit  commons  bot-host 0.32.3: the AI page honors a bot's BRAIN_NOW (what it really runs)
+2026-12-15  commit  home     docs(design): attend-and-scan owner decisions, draft rule A5, inline architect 
 ```
 <!--ACTIVITY:END-->
 
