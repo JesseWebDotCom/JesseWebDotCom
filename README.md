@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-16  commit  home     feat(place): a face in a picture or on a screen is never matched as present (PL
-2026-12-16  commit  commons  fix(ui): trigger popover heading only while open
-2026-12-16  commit  home     feat(place): the survey tells screens, framed pictures, mirrors and windows apa
-2026-12-16  commit  commons  feat(ui): mention list icon, heading and fill width
-2026-12-16  commit  home     docs(plans): scorecard Seen for the compact question, pinned find and the Code 
+2026-12-17  commit  home  feat(perception): a companion's interests reach a picture turn in chat (PERCEPT-31
+2026-12-17  commit  home  feat(perception): the song tool names what the house is already playing, for adult
+2026-12-17  commit  home  feat(perception): still after a fall asks once and tells a consented carer, librar
+2026-12-17  commit  home  feat(perception): care notices from door and stove sensors, off without consent, l
+2026-12-17  commit  home  docs(design): consent for care notices, needed before any care scenario runs
 ```
 <!--ACTIVITY:END-->
 
