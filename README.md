@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-17  commit  home  feat(perception): a companion's interests reach a picture turn in chat (PERCEPT-31
-2026-12-17  commit  home  feat(perception): the song tool names what the house is already playing, for adult
-2026-12-17  commit  home  feat(perception): still after a fall asks once and tells a consented carer, librar
-2026-12-17  commit  home  feat(perception): care notices from door and stove sensors, off without consent, l
-2026-12-17  commit  home  docs(design): consent for care notices, needed before any care scenario runs
+2026-12-18  commit  home  test(accept): G08 the robot's camera frame of a title screen is named, a blank fra
+2026-12-18  commit  home  test(accept): G06 a face is named by the robot, still named after the hub and robo
+2026-12-18  commit  home  feat(robot): a plain-text notice sent down the robot channel is said once when the
+2026-12-18  commit  home  feat(perception): a learned voice is attributed to its name for addressing and mem
+2026-12-18  commit  home  test(accept): G04 wake face, a voice 40 degrees left and a person at 25: the head 
 ```
 <!--ACTIVITY:END-->
 
