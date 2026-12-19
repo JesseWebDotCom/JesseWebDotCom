@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-18  commit  home  test(accept): G08 the robot's camera frame of a title screen is named, a blank fra
-2026-12-18  commit  home  test(accept): G06 a face is named by the robot, still named after the hub and robo
-2026-12-18  commit  home  feat(robot): a plain-text notice sent down the robot channel is said once when the
-2026-12-18  commit  home  feat(perception): a learned voice is attributed to its name for addressing and mem
-2026-12-18  commit  home  test(accept): G04 wake face, a voice 40 degrees left and a person at 25: the head 
+2026-12-19  commit  home     Pin code-agent-v0.2.1
+2026-12-19  commit  home     Add guarded code subagents
+2026-12-19  commit  home     Pin code-agent-v0.2.0
+2026-12-19  commit  commons  Replace pi fork with read-only subagent
+2026-12-19  commit  home     ui: show Pi search activity in Code transcript
 ```
 <!--ACTIVITY:END-->
 
