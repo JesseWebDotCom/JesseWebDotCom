@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-19  commit  home     Pin code-agent-v0.2.1
-2026-12-19  commit  home     Add guarded code subagents
-2026-12-19  commit  home     Pin code-agent-v0.2.0
-2026-12-19  commit  commons  Replace pi fork with read-only subagent
-2026-12-19  commit  home     ui: show Pi search activity in Code transcript
+2026-12-20  commit  home  revert(chat): the every-reply write-claim check replaced true replies
+2026-12-20  commit  home  fix(chat): every reply with no write receipt is checked, and only the false senten
+2026-12-20  commit  home  fix(ui): skip link, focus on page change, and the finished reply is announced
+2026-12-20  commit  home  chore(i18n): extract the new settings and sign-in messages
+2026-12-20  commit  home  fix(ui): the sign-in password can be shown or hidden
 ```
 <!--ACTIVITY:END-->
 
