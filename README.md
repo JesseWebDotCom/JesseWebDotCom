@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-20  commit  home  revert(chat): the every-reply write-claim check replaced true replies
-2026-12-20  commit  home  fix(chat): every reply with no write receipt is checked, and only the false senten
-2026-12-20  commit  home  fix(ui): skip link, focus on page change, and the finished reply is announced
-2026-12-20  commit  home  chore(i18n): extract the new settings and sign-in messages
-2026-12-20  commit  home  fix(ui): the sign-in password can be shown or hidden
+2026-12-21  commit  home  test(robot): the appearance setting is off by default, and the age guess is what t
+2026-12-21  commit  home  feat(robot): appearance guesses in the camera line, said only when asked, off by d
+2026-12-21  commit  home  Pin Stack 17ef1d7
+2026-12-21  commit  home  feat(approvals): unattended runs never buy, delete, pay or mail on their own (TASK
+2026-12-21  commit  home  feat(approvals): written rules, honoured on every approval path (STEER-08)
 ```
 <!--ACTIVITY:END-->
 
