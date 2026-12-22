@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-21  commit  home  test(robot): the appearance setting is off by default, and the age guess is what t
-2026-12-21  commit  home  feat(robot): appearance guesses in the camera line, said only when asked, off by d
-2026-12-21  commit  home  Pin Stack 17ef1d7
-2026-12-21  commit  home  feat(approvals): unattended runs never buy, delete, pay or mail on their own (TASK
-2026-12-21  commit  home  feat(approvals): written rules, honoured on every approval path (STEER-08)
+2026-12-22  commit  home     Pin ui-v0.5.990
+2026-12-22  commit  home     feat(code): a coding session's thread can be compacted; the next turn starts fr
+2026-12-22  commit  home     Pin spec-v0.1.587
+2026-12-22  commit  commons  test(spec): robot route count is 28
+2026-12-22  commit  commons  spec: hosted robot network contract (ROBOT-NET-01), roles, leased ports 62900-6
 ```
 <!--ACTIVITY:END-->
 
