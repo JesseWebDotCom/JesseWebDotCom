@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-22  commit  home     Pin ui-v0.5.990
-2026-12-22  commit  home     feat(code): a coding session's thread can be compacted; the next turn starts fr
-2026-12-22  commit  home     Pin spec-v0.1.587
-2026-12-22  commit  commons  test(spec): robot route count is 28
-2026-12-22  commit  commons  spec: hosted robot network contract (ROBOT-NET-01), roles, leased ports 62900-6
+2026-12-23  commit  home  feat(watches): TASK-10, a watch stated in words becomes an editable draft (draft r
+2026-12-23  commit  home  feat(children): HOME-05, quiet hours and study hours per child (guardian-held sett
+2026-12-23  commit  home  feat(schedules): AUTO-04 and AUTO-06, a scheduled turn remembers its last result a
+2026-12-23  commit  home  feat(tasks): TASK-07, a page per task at /activity/tasks/:id (plan with step times
+2026-12-23  commit  home  feat(skills): HOME-10, household and personal skills written in Settings, versione
 ```
 <!--ACTIVITY:END-->
 
