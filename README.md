@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-23  commit  home  feat(watches): TASK-10, a watch stated in words becomes an editable draft (draft r
-2026-12-23  commit  home  feat(children): HOME-05, quiet hours and study hours per child (guardian-held sett
-2026-12-23  commit  home  feat(schedules): AUTO-04 and AUTO-06, a scheduled turn remembers its last result a
-2026-12-23  commit  home  feat(tasks): TASK-07, a page per task at /activity/tasks/:id (plan with step times
-2026-12-23  commit  home  feat(skills): HOME-10, household and personal skills written in Settings, versione
+2026-12-24  commit  home  fix(companions): four pack-screen defects: the Make higher quality line is hidden 
+2026-12-24  commit  home  fix(lander): the co-located src tests gate passes ./-prefixed paths to bun, so a l
+2026-12-24  commit  home  fix(turn): a typed No declines a pending approval only when the whole message is a
+2026-12-24  commit  home  docs(turn): three turn-pipeline literals are named rules with one design record (d
+2026-12-24  commit  home  refactor(turn): two plain-code checks the rule-budget lint counted as rules become
 ```
 <!--ACTIVITY:END-->
 
