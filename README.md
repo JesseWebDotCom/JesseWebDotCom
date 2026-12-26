@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-25  commit  commons  bot-host 0.108.0: version, lock and line length
-2026-12-25  commit  home     feat(notifications): adult quiet hours (HOME-05): an adult sets person.quiet_ho
-2026-12-25  commit  commons  bot-host 0.108.0: lead_lag, so a motor that trails its command is not taken for
-2026-12-25  commit  home     fix(code): an unattended coding run no longer stops at its first edit, and ever
-2026-12-25  commit  home     fix(consent): the stop asking offer is made only for plain adds, every other or
+2026-12-26  commit  commons  docs(backlog): shared urgent cue detector helpers are not built
+2026-12-26  commit  home     docs(backlog): rows for the unbuilt parts of the urgent tier (verify: docs)
+2026-12-26  commit  home     fix(weather): weatherCard test asks for the precipitation fields the bundled 0.
+2026-12-26  commit  home     Catalogs: regenerate source line references (main's were stale); verify: ui
+2026-12-26  commit  home     Phone: Projects header is one row (icon Create), New project rows give the name
 ```
 <!--ACTIVITY:END-->
 
