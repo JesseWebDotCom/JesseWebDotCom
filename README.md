@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-26  commit  commons  docs(backlog): shared urgent cue detector helpers are not built
-2026-12-26  commit  home     docs(backlog): rows for the unbuilt parts of the urgent tier (verify: docs)
-2026-12-26  commit  home     fix(weather): weatherCard test asks for the precipitation fields the bundled 0.
-2026-12-26  commit  home     Catalogs: regenerate source line references (main's were stale); verify: ui
-2026-12-26  commit  home     Phone: Projects header is one row (icon Create), New project rows give the name
+2026-12-27  commit  commons  feat(ui): 0.5.1039, thread list tokens for helper indent and last-line height (
+2026-12-27  commit  home     Pin ui-v0.5.1038
+2026-12-26  commit  home     I5: worker, model and effort picker moves to the row under the composer on wide
+2026-12-27  commit  commons  ui: compile and flag the new kit strings
+2026-12-27  commit  commons  ui: composer suggestion, dictation cancel/send and note, capped two-row radius,
 ```
 <!--ACTIVITY:END-->
 
