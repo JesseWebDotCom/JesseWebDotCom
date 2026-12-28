@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-27  commit  commons  feat(ui): 0.5.1039, thread list tokens for helper indent and last-line height (
-2026-12-27  commit  home     Pin ui-v0.5.1038
-2026-12-26  commit  home     I5: worker, model and effort picker moves to the row under the composer on wide
-2026-12-27  commit  commons  ui: compile and flag the new kit strings
-2026-12-27  commit  commons  ui: composer suggestion, dictation cancel/send and note, capped two-row radius,
+2026-12-28  commit  home     Queued chips: Send now and the X no longer overlap; with ui-v0.5.1048 no scroll
+2026-12-28  commit  home     Pin ui-v0.5.1048
+2026-12-28  commit  home     Test: the queued chip's X keeps clear of Send now (red until the fix) (verify: 
+2026-12-28  commit  commons  ui 0.5.1048: composer queue hit-area room (verify: ui)
+2026-12-28  commit  home     Local coder helper: review fixes (no helper after Stop, inherited taint holds n
 ```
 <!--ACTIVITY:END-->
 
