@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-28  commit  home     Queued chips: Send now and the X no longer overlap; with ui-v0.5.1048 no scroll
-2026-12-28  commit  home     Pin ui-v0.5.1048
-2026-12-28  commit  home     Test: the queued chip's X keeps clear of Send now (red until the fix) (verify: 
-2026-12-28  commit  commons  ui 0.5.1048: composer queue hit-area room (verify: ui)
-2026-12-28  commit  home     Local coder helper: review fixes (no helper after Stop, inherited taint holds n
+2026-12-29  commit  catalog  Media lookup 0.3.0: Home's search can ask for the lead cast names (ported from 
+2026-12-29  commit  commons  spec 0.1.637: a list item carries its store aisle and who set it (AISLE-01, ver
+2026-12-28  commit  commons  ui 0.5.1050: version matches the tag (ui-v0.5.1049 was tagged with 0.5.1048 ins
+2026-12-28  commit  commons  Settings page rows can show a current value, and secrets can be edited in a dia
+2026-12-28  commit  commons  spec 0.1.636: the emergency and allergy card of a person or pet (CARE-CARD, ver
 ```
 <!--ACTIVITY:END-->
 
