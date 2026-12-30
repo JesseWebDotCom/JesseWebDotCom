@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-29  commit  catalog  Media lookup 0.3.0: Home's search can ask for the lead cast names (ported from 
-2026-12-29  commit  commons  spec 0.1.637: a list item carries its store aisle and who set it (AISLE-01, ver
-2026-12-28  commit  commons  ui 0.5.1050: version matches the tag (ui-v0.5.1049 was tagged with 0.5.1048 ins
-2026-12-28  commit  commons  Settings page rows can show a current value, and secrets can be edited in a dia
-2026-12-28  commit  commons  spec 0.1.636: the emergency and allergy card of a person or pet (CARE-CARD, ver
+2026-12-30  commit  commons  bot-host 0.122.0: report a joint as stalled only when it is not following
+2026-12-30  commit  commons  ui 0.5.1056: own-message bubble colors in the look, a topic mark on the status 
+2026-12-30  commit  commons  test: record phase 0 voice delivery stall gap as strict xfail
+2026-12-30  commit  commons  ui 0.5.1055: labeled list sections, a shaped row state mark, icons on level cho
+2026-12-30  commit  commons  bot-host 0.121.0: a lost brain is silent until someone talks to the robot
 ```
 <!--ACTIVITY:END-->
 
