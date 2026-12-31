@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-30  commit  commons  bot-host 0.122.0: report a joint as stalled only when it is not following
-2026-12-30  commit  commons  ui 0.5.1056: own-message bubble colors in the look, a topic mark on the status 
-2026-12-30  commit  commons  test: record phase 0 voice delivery stall gap as strict xfail
-2026-12-30  commit  commons  ui 0.5.1055: labeled list sections, a shaped row state mark, icons on level cho
-2026-12-30  commit  commons  bot-host 0.121.0: a lost brain is silent until someone talks to the robot
+2026-12-31  commit  commons  PREP-53: the warning tone uses the status-warning token, which exists (verify: 
+2026-12-31  commit  commons  PREP-53: SplitProgress shows two readings in one bar (verify: bun test)
+2026-12-31  commit  commons  PREP-53: a menu can size to its content (verify: home tests)
+2026-12-31  commit  commons  PREP-53: Progress takes a tone for a meter that is near or at its limit (verify
+2026-12-31  commit  commons  bot-template: list the ringing phone module as shared
 ```
 <!--ACTIVITY:END-->
 
