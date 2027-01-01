@@ -92,11 +92,11 @@ These days my focus is **enterprise AI**: evaluating, integrating, governing, an
 
 <!--ACTIVITY:START-->
 ```text
-2026-12-31  commit  commons  PREP-53: the warning tone uses the status-warning token, which exists (verify: 
-2026-12-31  commit  commons  PREP-53: SplitProgress shows two readings in one bar (verify: bun test)
-2026-12-31  commit  commons  PREP-53: a menu can size to its content (verify: home tests)
-2026-12-31  commit  commons  PREP-53: Progress takes a tone for a meter that is near or at its limit (verify
-2026-12-31  commit  commons  bot-template: list the ringing phone module as shared
+2027-01-01  commit  home     fix(gate): the full check runs its test suites on the watcher's worker counts, 
+2027-01-01  commit  commons  bot-host 0.141.0: talk in the room no longer ends a look-around, and a head tha
+2027-01-01  commit  home     fix(shell): House is in the app catalog, so it can be found and pinned to the m
+2027-01-01  commit  commons  spec: youtube.no_shorts and youtube.allow_comments person settings (YT-SHORTS-0
+2027-01-01  commit  home     fix(turn): a failed smart home call is told to the model as a failure, never an
 ```
 <!--ACTIVITY:END-->
 
